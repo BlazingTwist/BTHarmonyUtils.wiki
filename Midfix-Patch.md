@@ -103,3 +103,4 @@ public void TakeDamage(int damage) {
 * [Instruction Simplifier](https://github.com/BlazingTwist/BTHarmonyUtils/wiki/Instruction-Simplifier) - simplification rules apply to MidFixInstructionMatchers.
 * [Instruction Mask](https://github.com/BlazingTwist/BTHarmonyUtils/wiki/Instruction-Mask) - recommended for matching CodeInstructions
 * [IEnumerator Patching](https://github.com/BlazingTwist/BTHarmonyUtils/wiki/IEnumerator-Patching) - if you want to apply Midfix Patches to Methods that return 'IEnumerator's
+* [HarmonyTargetMethod and HarmonyTargetMethods](https://harmony.pardeike.net/articles/patching-auxilary.html) - both are supported by MidFix patches.
