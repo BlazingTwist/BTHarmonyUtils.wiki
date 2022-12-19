@@ -1,23 +1,24 @@
 To improve patch reliability, all CodeInstructions will be simplified when testing for equality.
 
 This table shows all simplifications:
+
 |Simplified|Original|
 |:---|:---|
-|`Ldarg_S <arg>`|`Ldarg <arg>`, `Ldarg_0`, `Ldarg_1`, `Ldarg_2`, `Ldarg_3`|
-|`Ldloc_S <local>`|`Ldloc <local>`, `Ldloc_0`, `Ldloc_1`, `Ldloc_2`, `Ldloc_3`|
-|`Stloc_S <local>`|`Stloc <local>`, `Stloc_0`, `Stloc_1`, `Stloc_2`, `Stloc_3`|
-|`Ldc_I4_S <i4>`|`Ldc_I4 <i4>`, `Ldc_I4_0`, `Ldc_I4_1`, `Ldc_I4_2`, `Ldc_I4_3`,<br/>`Ldc_I4_4`, `Ldc_I4_5`, `Ldc_I4_6`, `Ldc_I4_7`, `Ldc_I4_8`, `Ldc_I4_M1`|
-|`Leave_S`|`Leave`|
-|`Br_S`|`Br`|
-|`Brfalse_S`|`Brfalse`|
-|`Brtrue_S`|`Brtrue`|
-|`Beq_S`|`Beq`|
-|`Bne_Un_S`|`Bne_Un`|
-|`Bge_S`|`Bge`, `Bge_Un`, `Bge_Un_S`|
-|`Ble_S`|`Ble`, `Ble_Un`, `Ble_Un_S`|
-|`Bgt_S`|`Bgt`, `Bgt_Un`, `Bgt_Un_S`|
-|`Blt_S`|`Blt`, `Blt_Un`, `Blt_Un_S`|
-|`Call`|`Callvirt`, `Calli`|
+|Ldarg_S \<arg>|Ldarg \<arg><br/>Ldarg_0<br/>Ldarg_1<br/>Ldarg_2<br/>Ldarg_3|
+|Ldloc_S \<local>|Ldloc \<local><br/>Ldloc_0<br/>Ldloc_1<br/>Ldloc_2<br/>Ldloc_3|
+|Stloc_S \<local>|Stloc \<local><br/>Stloc_0<br/>Stloc_1<br/>Stloc_2<br/>Stloc_3|
+|Ldc_I4_S \<i4>|Ldc_I4 \<i4><br/>Ldc_I4_0<br/>Ldc_I4_1<br/>Ldc_I4_2<br/>Ldc_I4_3<br/>Ldc_I4_4<br/>Ldc_I4_5<br/>Ldc_I4_6<br/>Ldc_I4_7<br/>Ldc_I4_8<br/>Ldc_I4_M1|
+|Leave_S|Leave|
+|Br_S|Br|
+|Brfalse_S|Brfalse|
+|Brtrue_S|Brtrue|
+|Beq_S|Beq|
+|Bne_Un_S|Bne_Un|
+|Bge_S|Bge<br/>Bge_Un<br/>Bge_Un_S|
+|Ble_S|Ble<br/>Ble_Un<br/>Ble_Un_S|
+|Bgt_S|Bgt<br/>Bgt_Un<br/>Bgt_Un_S|
+|Blt_S|Blt<br/>Blt_Un<br/>Blt_Un_S|
+|Call|Callvirt<br/>Calli|
 
 That means, for example, that `new CodeInstruction(OpCodes.Ldarg_1)` and `new CodeInstruction(OpCodes.Ldarg, 1)` will be treated as equal.
 
@@ -31,8 +32,20 @@ Let's call the instructions we're searching **on** `program` and the instruction
 `null`s in program-Instructions *only match `null`s* in search-Instructions.  
 **But** `null`s in search-Instructions *match anything* in program-Instructions.
 
-For example: `program(Ldfld, null) != search(Ldfld, <field>)` but `program(Ldfld, <field>) == search(Ldfld, null)`.  
-As well as `program(Ldfld, <field>) == search(null, null)`
+For example, these Instructions are treated as equal:
+|Program|Search|
+|:---|:---|
+|Ldfld \<field>|Ldfld \<field>|
+|Ldfld \<field>|Ldfld null|
+|Ldfld \<field>|null \<field>|
+|Ldfld \<field>|null null|
+
+But these are **not** equal:
+|Program|Search|
+|:---|:---|
+|Ldfld null|Ldfld \<field>|
+|null \<field>|Ldfld \<field>|
+|null null|Ldfld \<field>|
 
 <br/>
 
