@@ -24,7 +24,7 @@ That means, for example, that `new CodeInstruction(OpCodes.Ldarg_1)` and `new Co
 
 <br/>
 
-## CodeInstruction != CodeInstruction
+### CodeInstruction != CodeInstruction
 
 There is one more rule for comparing two CodeInstructions.  
 Let's call the instructions we're searching **on** `program` and the instructions we're searching **for** `search`.
