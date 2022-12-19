@@ -19,7 +19,7 @@ Console.WriteLine("msg3");
 
 </td><td>
 
-<img src="https://github.com/BlazingTwist/BTHarmonyUtils/blob/master/wiki/img/originalInstructions.jpg" alt="CodeInstruction representation" width="200"/>
+<img src="https://github.com/BlazingTwist/BTHarmonyUtils/blob/master/img/originalInstructions.jpg" alt="CodeInstruction representation" width="200"/>
 
 </td></tr></table>
 
@@ -30,9 +30,9 @@ In this example, we replace 'Console.WriteLine("msg2")' with 'Console.WriteLine(
 
 <table><tr><th>PullUp = 'false'</th><th>PullUp = 'true'</th></tr>
 </td><td>
-<img src="https://github.com/BlazingTwist/BTHarmonyUtils/blob/master/wiki/img/replaceNoPullup.jpg" alt="CodeInstruction representation" width="200"/>
+<img src="https://github.com/BlazingTwist/BTHarmonyUtils/blob/master/img/replaceNoPullup.jpg" alt="CodeInstruction representation" width="200"/>
 </td><td>
-<img src="https://github.com/BlazingTwist/BTHarmonyUtils/blob/master/wiki/img/replaceYesPullup.jpg" alt="CodeInstruction representation" width="200"/>
+<img src="https://github.com/BlazingTwist/BTHarmonyUtils/blob/master/img/replaceYesPullup.jpg" alt="CodeInstruction representation" width="200"/>
 </td></tr><tr><td>
 
 Result: 
@@ -69,9 +69,9 @@ In this example, we insert 'Console.WriteLine("my_message")' between 'Console.Wr
 
 <table><tr><th>PullUp = 'false'</th><th>PullUp = 'true'</th></tr>
 </td><td>
-<img src="https://github.com/BlazingTwist/BTHarmonyUtils/blob/master/wiki/img/insertNoPullup.jpg" alt="CodeInstruction representation" width="200"/>
+<img src="https://github.com/BlazingTwist/BTHarmonyUtils/blob/master/img/insertNoPullup.jpg" alt="CodeInstruction representation" width="200"/>
 </td><td>
-<img src="https://github.com/BlazingTwist/BTHarmonyUtils/blob/master/wiki/img/insertYesPullup.jpg" alt="CodeInstruction representation" width="200"/>
+<img src="https://github.com/BlazingTwist/BTHarmonyUtils/blob/master/img/insertYesPullup.jpg" alt="CodeInstruction representation" width="200"/>
 </td></tr><tr><td>
 
 Result: 
