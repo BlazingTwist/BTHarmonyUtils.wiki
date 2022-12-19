@@ -16,3 +16,11 @@ Console.WriteLine($"version: '{buffer.ReadInt32()}'");
 Console.WriteLine($"playerVersion: '{buffer.ReadNullTerminatedString()}'");
 Console.WriteLine($"engineVersion: '{buffer.ReadNullTerminatedString()}'");
 ```
+
+Results in:
+```
+format: 'UnityFS'
+version: '6'
+playerVersion: '5.x.x'
+engineVersion: '2019.4.5f1'
+```
