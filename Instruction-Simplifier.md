@@ -49,7 +49,7 @@ But these are **not** equal:
 
 <br/>
 
-## Instruction-Simplification is used by
+### Instruction-Simplification is used by
 
 * [Instruction Masks](https://github.com/BlazingTwist/BTHarmonyUtils/wiki/Instruction-Mask)
 * [Midfix Patches](https://github.com/BlazingTwist/BTHarmonyUtils/wiki/Midfix-Patch)
