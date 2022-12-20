@@ -1,6 +1,6 @@
 The InstructionSearcher functions very similarly to CodeReplacementPatches, except for two things:
 * It never changes code.
-* It returns the matching CodeInstructions for you.
+* It returns the matching CodeInstructions to you.
 
 ### Example
 
