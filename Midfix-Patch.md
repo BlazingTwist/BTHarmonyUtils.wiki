@@ -89,6 +89,16 @@ public void TakeDamage(int damage) {
 
 <br/>
 
+### Apply the Patch
+
+Just like with Harmony's Attribute based Patches, you must tell BTHU to apply your MidFix Patches.
+```cs
+Harmony harmony = /* ... */
+BTHarmonyUtils.PatcherUtils.PatchAll(harmony);
+```
+
+<br/>
+
 ### Other Features
 
 * Just like with Harmony, you can specify a `priority` to control the order in which Midfix patches are applied (higher priorities are applied first)  
