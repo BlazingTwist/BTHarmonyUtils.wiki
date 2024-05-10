@@ -223,7 +223,7 @@ public void Reload(Player player) {
 * [Instruction Simplifier](https://github.com/BlazingTwist/BTHarmonyUtils/wiki/Instruction-Simplifier) - simplification rules apply to CodeReplacementPatches.
 * [Instruction Mask](https://github.com/BlazingTwist/BTHarmonyUtils/wiki/Instruction-Mask) - recommended for matching CodeInstructions
 * [IEnumerator Patching](https://github.com/BlazingTwist/BTHarmonyUtils/wiki/IEnumerator-Patching) - if you want to apply Transpiler Patches to Methods that return 'IEnumerator's
-* [HarmonyTargetMethod and HarmonyTargetMethods](https://harmony.pardeike.net/articles/patching-auxilary.html) - both are supported for Transpiler Patches.
+* [HarmonyTargetMethod and HarmonyTargetMethods](https://harmony.pardeike.net/articles/patching-auxiliary.html) - both are supported for Transpiler Patches.
 
 <br/>
 
