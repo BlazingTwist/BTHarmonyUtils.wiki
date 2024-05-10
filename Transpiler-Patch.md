@@ -167,8 +167,11 @@ public class Gun_Patch {
         CodeReplacementPatch patch = new CodeReplacementPatch(
                 expectedMatches: 1,
                 targetInstructions: new[] {
+                        // The property getter for 'MagazineSize' is called as a method. 'this.get_MagazineSize()'
+                        // In this example I'm matching for any method call, but you could also obtain the Property-Getter using AccessTools
                         InstructionMask.MatchOpCode(OpCodes.Ldarg_0),
                         InstructionMask.MatchOpCode(OpCodes.Call),
+
                         InstructionMask.MatchInstruction(OpCodes.Call, takeAmmoFromReserves),
                 },
                 insertInstructions: new[] {
